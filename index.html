@@ -44,13 +44,13 @@
   /* Header */
   header { display: flex; align-items: center; justify-content: space-between; height: 64px; }
   .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; font-weight: 600; letter-spacing: -0.01em; }
-  .brand svg { width: 22px; height: 22px; }
+  .brand svg { width: 22px; height: 22px; stroke-width: 8.33; }
   header nav a { color: var(--text2); text-decoration: none; font-size: 15px; margin-left: 24px; }
   header nav a:hover { color: var(--text); }
 
   /* Hero */
   .hero { text-align: center; padding: 72px 0 40px; }
-  .hero .mark { width: 88px; height: 88px; color: var(--signal); }
+  .hero .mark { width: 88px; height: 88px; color: var(--signal); stroke-width: 4.5; }
   .hero h1 { font-size: clamp(44px, 8vw, 72px); line-height: 1.02; font-weight: 700; margin-top: 24px; }
   .hero .lede { margin: 18px auto 0; font-size: clamp(18px, 2.4vw, 22px); }
   .download { display: inline-flex; align-items: center; gap: 10px; margin-top: 36px; padding: 0 28px; height: 52px;
@@ -66,6 +66,13 @@
   .shot { display: block; width: 100%; max-width: 320px; height: auto; border-radius: 12px; border: 1px solid var(--frame);
     box-shadow: 0 30px 80px rgba(0,0,0,.35); }
   .hero .shot { margin: 64px auto 0; max-width: 340px; }
+  /* The live panel: the real screenshot, with the shape and pitch lines drawn on canvases on top.
+     Positions are the app's layout in points (panel 320 x 374 pt). */
+  .live { position: relative; width: 100%; max-width: 340px; margin: 64px auto 0; }
+  .live .shot { margin: 0; max-width: none; }
+  .live canvas { position: absolute; pointer-events: none; }
+  .live .glyph { left: 26.25%; top: 6.417%; width: 47.5%; height: 40.642%; }
+  .live .trace { left: 6.25%; top: 68.984%; width: 87.5%; height: 12.834%; }
   .shots { display: flex; gap: 32px; justify-content: center; align-items: flex-start; flex-wrap: wrap; margin-top: 48px; }
   .shots figure { margin: 0; }
   .shots figcaption { color: var(--text3); font-size: 14px; text-align: center; margin-top: 14px; }
@@ -127,7 +134,7 @@
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="mark" viewBox="0 0 100 100">
     <path d="M83.01 51.98 C83.26 53.43 83.50 54.90 83.63 56.41 C83.77 57.92 83.87 59.48 83.82 61.04 C83.77 62.61 83.65 64.22 83.36 65.80 C83.07 67.38 82.66 68.98 82.08 70.50 C81.50 72.03 80.77 73.54 79.90 74.93 C79.03 76.32 77.99 77.65 76.86 78.84 C75.72 80.03 74.42 81.11 73.08 82.06 C71.73 83.00 70.26 83.82 68.78 84.51 C67.30 85.20 65.73 85.75 64.18 86.21 C62.62 86.67 61.03 87.00 59.46 87.27 C57.88 87.54 56.30 87.71 54.72 87.83 C53.14 87.95 51.57 88.00 50.00 88.00 C48.43 88.00 46.86 87.95 45.28 87.83 C43.70 87.71 42.12 87.54 40.54 87.27 C38.97 87.00 37.38 86.67 35.82 86.21 C34.27 85.75 32.70 85.20 31.22 84.51 C29.74 83.82 28.27 83.00 26.92 82.06 C25.58 81.11 24.28 80.03 23.14 78.84 C22.01 77.65 20.97 76.32 20.10 74.93 C19.23 73.54 18.50 72.03 17.92 70.50 C17.34 68.98 16.93 67.38 16.64 65.80 C16.35 64.22 16.23 62.61 16.18 61.04 C16.13 59.48 16.23 57.92 16.37 56.41 C16.50 54.90 16.74 53.43 16.99 51.98 C17.24 50.54 17.55 49.14 17.87 47.75 C18.19 46.36 18.53 45.01 18.89 43.65 C19.25 42.28 19.61 40.93 20.02 39.57 C20.44 38.20 20.86 36.83 21.35 35.44 C21.85 34.06 22.37 32.66 23.00 31.27 C23.63 29.88 24.32 28.47 25.13 27.11 C25.93 25.75 26.83 24.38 27.84 23.11 C28.86 21.83 29.99 20.58 31.22 19.46 C32.45 18.33 33.81 17.26 35.24 16.35 C36.67 15.44 38.23 14.63 39.82 13.99 C41.41 13.35 43.11 12.84 44.80 12.50 C46.50 12.17 48.27 12.00 50.00 12.00 C51.73 12.00 53.50 12.17 55.20 12.50 C56.89 12.84 58.59 13.35 60.18 13.99 C61.77 14.63 63.33 15.44 64.76 16.35 C66.19 17.26 67.55 18.33 68.78 19.46 C70.01 20.58 71.14 21.83 72.16 23.11 C73.17 24.38 74.07 25.75 74.87 27.11 C75.68 28.47 76.37 29.88 77.00 31.27 C77.63 32.66 78.15 34.06 78.65 35.44 C79.14 36.83 79.56 38.20 79.98 39.57 C80.39 40.93 80.75 42.28 81.11 43.65 C81.47 45.01 81.81 46.36 82.13 47.75 C82.45 49.14 82.76 50.54 83.01 51.98 Z"
-      fill="none" stroke="currentColor" stroke-width="8.33" stroke-linejoin="round"/>
+      fill="none" stroke="currentColor" stroke-linejoin="round"/>
   </symbol>
 </svg>
 
@@ -145,10 +152,14 @@
       <summary>SHA-256 checksum</summary>
       <span class="mono">d8eeccee9217334716f68bb5e6b703605c513115b7d0e1db26a75ef877fa3303</span>
     </details>
-    <picture>
-      <source srcset="img/white-live.png" media="(prefers-color-scheme: light)">
-      <img class="shot" src="img/live.png" width="320" height="374" alt="Scramdio's menu bar panel while disguising: an orange outline shape, the word Disguised, and two lines comparing your pitch with the disguised pitch.">
-    </picture>
+    <div class="live" id="live-panel">
+      <picture>
+        <source srcset="img/white-live.png" media="(prefers-color-scheme: light)" data-live-bg="img/white-live-bg.png">
+        <img class="shot" src="img/live.png" data-live-bg="img/live-bg.png" width="320" height="374" alt="Scramdio's menu bar panel while disguising: an orange outline shape that moves with the voice, the word Disguised, and two lines comparing your pitch with the disguised pitch.">
+      </picture>
+      <canvas class="glyph" aria-hidden="true"></canvas>
+      <canvas class="trace" aria-hidden="true"></canvas>
+    </div>
   </div>
 
   <section id="why">
@@ -239,6 +250,152 @@
 
 </div>
 <script>
+  // Live hero panel. A direct port of the app's drawing code: VoiceParams.glyphProfile,
+  // GlyphGeometry.points, VoiceGlyph (live tone), PitchTrace and the onboarding's DemoVoice.
+  (function () {
+    var root = document.getElementById("live-panel");
+    if (!root || !window.requestAnimationFrame) return;
+    var glyphCanvas = root.querySelector("canvas.glyph"), traceCanvas = root.querySelector("canvas.trace");
+    var SIGNAL = "#ff6629", BANDS = 32, HISTORY = 180, TICK = 1 / 30;
+    var light = window.matchMedia("(prefers-color-scheme: light)");
+    var reduce = window.matchMedia("(prefers-reduced-motion: reduce)");
+    function text3() { return light.matches ? "rgba(0,0,0,0.38)" : "rgba(255,255,255,0.34)"; }
+
+    // The voice shown in the screenshot (Voice 7159).
+    var voice = { pitch: 4.2, formant: 3.1, shape: [0.8, -0.6, 0.4] };
+    function profile(a) {
+      var s = voice.shape, th = a + Math.PI / 2;
+      var tall = 0.085 + 0.045 * s[1] + 0.012 * voice.pitch / 4;
+      var brow = 0.040 * s[0] + 0.025;
+      var square = 0.022 * s[2] + 0.010 * voice.formant / 5;
+      return 1 + tall * Math.cos(2 * th) + brow * Math.cos(3 * th) - square * Math.cos(4 * th);
+    }
+
+    // DemoVoice: syllables, pauses, a lively "you" pitch and a calmer, higher disguised one.
+    var t = 0, inHist = [], outHist = [], inPitch = 0, outPitch = 0, bands = [];
+    for (var i = 0; i < HISTORY; i++) { inHist.push(0); outHist.push(0); }
+    function tick() {
+      t += TICK;
+      var phrase = (t % 3.4) < 2.7, syllable = Math.sin(t * 2 * Math.PI * 2.3) > -0.8, voiced = phrase && syllable;
+      var inF0 = voiced ? 118 * (1 + 0.11 * Math.sin(t * 1.9) + 0.04 * Math.sin(t * 7.3)) : 0;
+      var outF0 = voiced ? 151 * (1 + 0.05 * Math.sin(t * 1.9 + 0.4) + 0.02 * Math.sin(t * 6.1)) : 0;
+      if (inF0 > 0) { inPitch = inF0; outPitch = outF0; }
+      inHist.shift(); inHist.push(inF0); outHist.shift(); outHist.push(outF0);
+      var energy = voiced ? 0.75 + 0.25 * Math.sin(t * 9) : 0.08;
+      bands = [];
+      for (var b = 0; b < BANDS; b++) {
+        var x = b / (BANDS - 1);
+        var shape = 0.85 * Math.exp(-Math.pow((x - 0.30) / 0.10, 2)) + 0.65 * Math.exp(-Math.pow((x - 0.55) / 0.09, 2))
+                  + 0.45 * Math.exp(-Math.pow((x - 0.75) / 0.08, 2));
+        bands.push(Math.min(1, energy * (0.25 + shape * 0.75 - x * 0.15)));
+      }
+    }
+    for (var k = 0; k < HISTORY; k++) tick(); // start with a full trace
+
+    // Size a canvas in app points (the panel is 320 pt wide), at device resolution.
+    function prepare(canvas, wPt, hPt) {
+      var cssW = canvas.clientWidth, dpr = window.devicePixelRatio || 1;
+      if (!cssW) return null;
+      var w = Math.round(cssW * dpr), h = Math.round(canvas.clientHeight * dpr);
+      if (canvas.width !== w || canvas.height !== h) { canvas.width = w; canvas.height = h; }
+      var ctx = canvas.getContext("2d");
+      ctx.setTransform(w / wPt, 0, 0, h / hPt, 0, 0);
+      ctx.clearRect(0, 0, wPt, hPt);
+      return ctx;
+    }
+
+    function drawGlyph(now) {
+      var ctx = prepare(glyphCanvas, 152, 152);
+      if (!ctx) return;
+      // Smooth across frequency first (Gaussian, sigma 3 bands).
+      var smooth = bands.map(function (_, i) {
+        var acc = 0, wsum = 0;
+        for (var j = 0; j < bands.length; j++) { var w = Math.exp(-Math.pow((j - i) / 3, 2) / 2); acc += w * bands[j]; wsum += w; }
+        return acc / wsum;
+      });
+      var N = 240, raw = [], minX = Infinity, maxX = -Infinity, minY = Infinity, maxY = -Infinity;
+      for (var n = 0; n < N; n++) {
+        var a = n / N * 2 * Math.PI, r = profile(a);
+        var x = (a + Math.PI / 2) % (2 * Math.PI), pos = x <= Math.PI ? x / Math.PI : (2 * Math.PI - x) / Math.PI;
+        var fb = pos * (BANDS - 1), lo = Math.floor(fb), hi = Math.min(lo + 1, BANDS - 1), fr = fb - lo;
+        var bv = smooth[lo] * (1 - fr) + smooth[hi] * fr;
+        var m = 1 + 0.10 * Math.pow(bv, 1.5) + 0.005 * Math.sin(2 * a + now * 1.1);
+        raw.push([a, r, m]);
+        var px = Math.cos(a) * r, py = Math.sin(a) * r;
+        minX = Math.min(minX, px); maxX = Math.max(maxX, px); minY = Math.min(minY, py); maxY = Math.max(maxY, py);
+      }
+      var scale = 152 * 0.74 / Math.max(maxX - minX, maxY - minY), cx = (minX + maxX) / 2, cy = (minY + maxY) / 2;
+      ctx.beginPath();
+      raw.forEach(function (p, idx) {
+        var X = 76 + (Math.cos(p[0]) * p[1] * p[2] - cx) * scale, Y = 76 + (Math.sin(p[0]) * p[1] * p[2] - cy) * scale;
+        idx ? ctx.lineTo(X, Y) : ctx.moveTo(X, Y);
+      });
+      ctx.closePath();
+      ctx.strokeStyle = SIGNAL; ctx.lineWidth = 2; ctx.lineJoin = "round";
+      ctx.stroke();
+    }
+
+    function drawTrace() {
+      var W = 280, H = 48, ctx = prepare(traceCanvas, W, H);
+      if (!ctx) return;
+      var voiced = inHist.concat(outHist, [inPitch, outPitch]).filter(function (f) { return f > 0; });
+      var fmin = voiced.length ? Math.min.apply(null, voiced) : 100, fmax = voiced.length ? Math.max.apply(null, voiced) : 200;
+      var mid = Math.sqrt(fmin * fmax), span = Math.max(2, fmax / fmin) * 1.2;
+      var lo = mid / Math.sqrt(span), hi = mid * Math.sqrt(span), plotW = W - 76;
+      function yFor(f) {
+        var v = (Math.log2(Math.max(f, lo)) - Math.log2(lo)) / (Math.log2(hi) - Math.log2(lo));
+        return H - Math.min(1, Math.max(0, v)) * (H - 6) - 3;
+      }
+      function line(data, color, width) {
+        var step = plotW / (data.length - 1), down = false;
+        ctx.beginPath();
+        data.forEach(function (f, i) {
+          if (f <= 0) { down = false; return; }
+          var X = i * step, Y = yFor(f);
+          down ? ctx.lineTo(X, Y) : ctx.moveTo(X, Y); down = true;
+        });
+        ctx.strokeStyle = color; ctx.lineWidth = width; ctx.lineCap = "round"; ctx.lineJoin = "round"; ctx.stroke();
+      }
+      line(inHist, text3(), 1.3);
+      line(outHist, SIGNAL, 1.6);
+      if (inPitch <= 0) return;
+      var yIn = yFor(inPitch), yOut = yFor(outPitch);
+      if (Math.abs(yIn - yOut) < 13) { // keep the labels apart; the higher pitch stays on top
+        var m = (yIn + yOut) / 2, up = outPitch >= inPitch;
+        yOut = m + (up ? -1 : 1) * 6.5; yIn = m + (up ? 1 : -1) * 6.5;
+      }
+      var clampY = function (y) { return Math.min(Math.max(y, 6), H - 6); };
+      ctx.textBaseline = "middle";
+      ctx.font = "10.5px ui-monospace, 'SF Mono', Menlo, monospace"; ctx.fillStyle = text3();
+      ctx.fillText("you " + Math.round(inPitch) + " Hz", plotW + 8, clampY(yIn));
+      ctx.font = "500 10.5px ui-monospace, 'SF Mono', Menlo, monospace"; ctx.fillStyle = SIGNAL;
+      ctx.fillText(Math.round(outPitch) + " Hz", plotW + 8, clampY(yOut));
+    }
+
+    // Swap the full screenshot for the one with the shape and lines removed, then draw.
+    root.querySelectorAll("[data-live-bg]").forEach(function (el) {
+      if (el.tagName === "SOURCE") el.srcset = el.getAttribute("data-live-bg"); else el.src = el.getAttribute("data-live-bg");
+    });
+
+    var last = 0, acc = 0, visible = true;
+    function frame(ms) {
+      var now = ms / 1000;
+      if (last) { acc += Math.min(now - last, 0.25); while (acc >= TICK) { tick(); acc -= TICK; } }
+      last = now;
+      drawGlyph(now); drawTrace();
+      if (!reduce.matches && visible) requestAnimationFrame(frame); else last = 0;
+    }
+    if ("IntersectionObserver" in window) {
+      new IntersectionObserver(function (entries) {
+        var was = visible; visible = entries[0].isIntersecting;
+        if (visible && !was && !reduce.matches) requestAnimationFrame(frame);
+      }).observe(root);
+    }
+    window.addEventListener("resize", function () { if (reduce.matches) requestAnimationFrame(frame); });
+    light.addEventListener && light.addEventListener("change", function () { requestAnimationFrame(frame); });
+    requestAnimationFrame(frame);
+  })();
+
   // Point the uninstall command at wherever this site is hosted (github.io today, a custom domain later).
   (function () {
     var el = document.getElementById("uninstall-cmd");
