@@ -23,7 +23,8 @@ fi
 defaults delete "$ID" 2>/dev/null
 for old in "${LEGACY_IDS[@]}"; do defaults delete "$old" 2>/dev/null; done
 rm -rf "$HOME/Library/Caches/$ID" "$HOME/Library/HTTPStorages/$ID" "$HOME/Library/HTTPStorages/$ID.binarycookies" \
-       "$HOME/Library/Saved Application State/$ID.savedState"
+       "$HOME/Library/Saved Application State/$ID.savedState" \
+       "$HOME/Library/Application Support/Scramdio" "$HOME/Library/Caches/Scramdio"   # natural voice model + compiled cache
 tccutil reset Microphone "$ID" >/dev/null 2>&1
 [ -d "/Applications/Scramdio.app" ] && mv "/Applications/Scramdio.app" "$HOME/.Trash/"
 echo "Scramdio is removed."
