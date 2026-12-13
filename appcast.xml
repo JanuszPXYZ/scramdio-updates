@@ -3,6 +3,27 @@
     <channel>
         <title>Scramdio</title>
         <item>
+            <title>1.1.0</title>
+            <pubDate>Sun, 13 Dec 2026 18:29:25 +0100</pubDate>
+            <sparkle:version>4</sparkle:version>
+            <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>Scramdio 1.1: a natural voice</h2>
+<ul>
+<li><b>Natural voice.</b> A neural voice model on your Mac turns your voice into a different, real-sounding person as you speak, with about a tenth of a second of delay. It needs macOS 15 on Apple silicon and a one-time 337 MB download: open the Voice page or Settings and choose Download.</li>
+<li><b>Voices matched to you.</b> Read a short text once, and Scramdio keeps the voices that hide you and sound smooth on your voice. The recording stays in memory and is deleted when your voices are chosen.</li>
+<li><b>Voice gallery.</b> Named voices with short descriptions; listen to each before you pick it. Saved voices remember theirs.</li>
+<li><b>Recording apps keep their sample rate.</b> Scramdio no longer changes the Scramdio Microphone's rate while an app is recording from it.</li>
+</ul>
+<p>Some people stay recognisable to speaker-recognition software in any voice. Voice setup tells you honestly if you're one of them.</p>
+]]></description>
+            <enclosure url="https://januszpxyz.github.io/scramdio-updates/Scramdio-1.1.0.zip" length="4757149" type="application/octet-stream" sparkle:edSignature="yyeV2Rx14r/lRD3HWyI3TLY4tu5/U5c0NPc+riOQsE43vK1f6zRYcr7WPzwJLu8HCcpBz8YzkC1HEkAI4DiBAg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://januszpxyz.github.io/scramdio-updates/Scramdio4-2.delta" sparkle:deltaFrom="2" length="2688762" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="979056" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ZbquWva9wITSOaLozG4EyRwjghW3igxQ5Hg1NDbkFvaFF6e2ouAOv5NCwwvgYa1SYAzKDOKYzFq9nUx8N+5dAg=="/>
+                <enclosure url="https://januszpxyz.github.io/scramdio-updates/Scramdio4-1.delta" sparkle:deltaFrom="1" length="2689178" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="979056" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="5AIBLIfdBvHV7f0WG3kbwr16Zzme4j3NryP5BCHnJMoVChOtdoSG88IR00zcVbkHNbo1N2otihAn+UMuemXkDw=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.0.1</title>
             <pubDate>Fri, 11 Dec 2026 15:23:15 +0100</pubDate>
             <sparkle:version>2</sparkle:version>
@@ -12,14 +33,6 @@
             <sparkle:deltas>
                 <enclosure url="https://januszpxyz.github.io/scramdio-updates/Scramdio2-1.delta" sparkle:deltaFrom="1" length="14774" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="979056" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="migyPjRYR2pTccM42pLakrkMuzcrCwKmg18S94QfdnVvn0im4xjC4giw9qJt6uC52/8VRzLrFW5fUhuNpMt2Dg=="/>
             </sparkle:deltas>
-        </item>
-        <item>
-            <title>1.0.0</title>
-            <pubDate>Fri, 11 Dec 2026 14:51:16 +0100</pubDate>
-            <sparkle:version>1</sparkle:version>
-            <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://januszpxyz.github.io/scramdio-updates/Scramdio-1.0.0.zip" length="2232954" type="application/octet-stream" sparkle:edSignature="8btozTJvXvAn28Zjv5XrR6QRLVmWP0MBv5NVrbLgcrGbQkUzVd9SMItnbn5s6u8Mi2sxcQQb8hZfrGNXs9BtBw=="/>
         </item>
     </channel>
 </rss>

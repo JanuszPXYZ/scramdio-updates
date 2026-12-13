@@ -148,15 +148,15 @@
   <div class="hero" id="download">
     <svg class="mark" viewBox="0 0 100 100" role="img" aria-label="Scramdio"><use href="#mark"/></svg>
     <h1>A voice that isn’t yours.</h1>
-    <p class="lede">Scramdio is a private microphone for your Mac. Interviewers hear every word clearly, in a voice that can’t be traced back to you.</p>
-    <a class="download" href="Scramdio-1.0.1.dmg">
+    <p class="lede">Scramdio is a private microphone for your Mac. As you speak, it turns your voice into a different, natural-sounding person, so interviewers hear every word, but not your voice.</p>
+    <a class="download" href="Scramdio-1.1.0.dmg">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12M6 11l6 6 6-6M5 20h14"/></svg>
       Download for Mac
     </a>
-    <p class="meta">Version 1.0.1 · 2.3 MB · macOS 14 Sonoma or later · Apple silicon and Intel</p>
+    <p class="meta">Version 1.1.0 · 4.9 MB · macOS 14 Sonoma or later · Natural voice: macOS 15 and Apple silicon</p>
     <details class="checksum">
       <summary>SHA-256 checksum</summary>
-      <span class="mono">d8eeccee9217334716f68bb5e6b703605c513115b7d0e1db26a75ef877fa3303</span>
+      <span class="mono">b3c1669b3989af092161beebcb8d5ea08a489967b88bb286e86d4c06262b1533</span>
     </details>
     <div class="live" id="live-panel">
       <picture>
@@ -176,7 +176,7 @@
   <section id="how">
     <h2>Three steps. Then just talk.</h2>
     <div class="steps">
-      <div class="card"><span class="num">1</span><h3>Install</h3><p>Open Scramdio and install its microphone. It asks for your password once.</p></div>
+      <div class="card"><span class="num">1</span><h3>Set up</h3><p>Install Scramdio’s microphone, download the natural voice, and read a short text so Scramdio can pick the voices that hide you best.</p></div>
       <div class="card"><span class="num">2</span><h3>Choose the mic</h3><p>In Zoom, Meet, Teams or your browser, pick <strong>Scramdio Microphone</strong>.</p></div>
       <div class="card"><span class="num">3</span><h3>Talk</h3><p>Scramdio switches on when the call starts listening and off when it stops. Nothing else to do.</p></div>
     </div>
@@ -185,10 +185,10 @@
   <section id="features">
     <h2>Small app. Careful details.</h2>
     <div class="features">
-      <div class="card"><h3><span class="accent">●</span> Real time</h3><p>Your voice is disguised as you speak, with about 50 ms of delay. Conversations stay natural.</p></div>
-      <div class="card"><h3>Stays on your Mac</h3><p>All processing happens locally. Nothing is recorded, stored or uploaded.</p></div>
+      <div class="card"><h3><span class="accent">●</span> A real-sounding voice</h3><p>A neural voice model on your Mac rebuilds your speech as someone else, as you talk, with about a tenth of a second of delay. Conversations stay natural.</p></div>
+      <div class="card"><h3>Matched to your voice</h3><p>Read a short text once. Scramdio tries its voices on your recording and keeps only the ones that hide you and sound smooth on you. Listen to each before you choose.</p></div>
       <div class="card"><h3>One voice per company</h3><p>Save a voice for each company, so every round sounds like the same person, just not you.</p></div>
-      <div class="card"><h3>Turns on by itself</h3><p>Automatic mode starts when an app listens to the Scramdio Microphone, and stops when the call ends.</p></div>
+      <div class="card"><h3>Stays on your Mac</h3><p>Your voice is processed locally and never uploaded. Calls are never recorded, and the voice setup reading is deleted as soon as your voices are chosen.</p></div>
       <div class="card"><h3>Safe by design</h3><p>Hearing yourself only works with headphones, so you can’t create a feedback howl. Sending your real voice always asks first.</p></div>
       <div class="card"><h3>Signed and up to date</h3><p>Notarized by Apple and signed with a Developer ID. Updates arrive in the app, and never interrupt a call.</p></div>
     </div>
@@ -196,14 +196,14 @@
       <figure>
         <picture>
           <source srcset="img/white-voice.png" media="(prefers-color-scheme: light)">
-          <img class="shot" src="img/voice.png" width="320" height="355" alt="The Voice page: the current voice, New Voice, and sliders for pitch, build, scramble, flatten, wander and brightness." loading="lazy">
+          <img class="shot" src="img/voice.png" width="320" height="505" alt="The Voice page: the current voice, an invitation to match voices to your own, and a list of named voices with short descriptions and preview buttons." loading="lazy">
         </picture>
-        <figcaption>Fine-tune a voice, or make a new one in a click.</figcaption>
+        <figcaption>Named voices, each one previewed before you pick it.</figcaption>
       </figure>
       <figure>
         <picture>
           <source srcset="img/white-settings.png" media="(prefers-color-scheme: light)">
-          <img class="shot" src="img/settings.png" width="320" height="483" alt="Settings grouped into Sound, Behavior and App." loading="lazy">
+          <img class="shot" src="img/settings.png" width="320" height="625" alt="Settings grouped into Sound, Behavior and App, starting with the voice engine." loading="lazy">
         </picture>
         <figcaption>Everything else, in one short list.</figcaption>
       </figure>
@@ -214,17 +214,18 @@
     <h2>Private by default.</h2>
     <ul class="plain">
       <li><strong>No account, no sign-up.</strong> Download it and use it.</li>
-      <li><strong>No recordings.</strong> Audio passes through memory and is gone a few milliseconds later.</li>
+      <li><strong>No recordings.</strong> Call audio passes through memory and is gone a fraction of a second later. The voice setup reading never touches the disk.</li>
       <li><strong>No analytics, no tracking.</strong> Not in the app, not on this website.</li>
-      <li><strong>One kind of network request:</strong> checking for updates, and Scramdio asks before doing that automatically. <a href="privacy.html">Privacy policy</a></li>
+      <li><strong>Two kinds of network request:</strong> checking for updates (Scramdio asks before doing that automatically) and the one-time download of the natural voice, when you choose it. Nothing about you is sent. <a href="privacy.html">Privacy policy</a></li>
     </ul>
   </section>
 
   <section id="limits">
     <h2>What it doesn’t hide.</h2>
-    <p class="lede">Scramdio changes how you sound: pitch, vocal tract and intonation. Be aware of what still identifies you:</p>
+    <p class="lede">Scramdio changes how you sound: the colour of your voice and its pitch. Be aware of what still identifies you:</p>
     <ul class="plain">
-      <li><strong>Your words.</strong> What you say, how you phrase it, your accent and pace come through unchanged.</li>
+      <li><strong>Your words and your rhythm.</strong> What you say, how you phrase it, your accent, timing and the shape of your intonation come through. Speaking in real time means Scramdio can’t change them.</li>
+      <li><strong>Some voices are harder to hide.</strong> Speaker-recognition software can still recognise some people in any disguised voice. In our tests with 12 people, voice setup found voices that hid 8 of them; for the other 4 it could only change how they sound. Voice setup tells you honestly which group you’re in.</li>
       <li><strong>Your face.</strong> If your camera is on, video identifies you more strongly than voice.</li>
       <li><strong>Different voices can be linked.</strong> Every voice hides your real one, but software that compares two of your disguised recordings, even in different voices, may still tell they’re the same person.</li>
       <li><strong>It’s a disguise, not a guarantee.</strong> It defeats casual voice reuse and cloning from your recording. A determined expert with the right tools might partly undo it.</li>
@@ -255,13 +256,15 @@
       <details><summary>Does it work with AirPods and other headsets?</summary>
         <p>Yes. Pick your headset as Scramdio’s microphone in Settings, and pick Scramdio Microphone in your call app.</p></details>
       <details><summary>Will the other person notice?</summary>
-        <p>They’ll hear a clear voice that’s higher or deeper than yours, with a slightly processed, phone-call quality. Use the same saved voice for every round with the same company.</p></details>
+        <p>With the natural voice, they hear a real-sounding person who isn’t you, about a tenth of a second behind, like a slightly slow connection. With Efficient, a clear voice that’s higher or deeper than yours, with a processed, phone-call quality. Use the same saved voice for every round with the same company.</p></details>
+      <details><summary>What is voice setup?</summary>
+        <p>Every voice is different, and a disguise that hides one person can sound too close to another. Voice setup asks you to read a short text (about 20 seconds), tries Scramdio’s voices on it, and keeps those that hide you and sound smooth on your voice. It takes about two minutes, runs entirely on your Mac, and deletes the reading afterwards. The previews you hear are your own words in each voice.</p></details>
       <details><summary>Why does it need my password?</summary>
         <p>Once, to install the Scramdio Microphone into macOS. Sound pauses in all apps for a few seconds while it installs, so don’t do it during a call.</p></details>
       <details><summary>How do I uninstall it?</summary>
         <p>In Scramdio, open Settings → About Scramdio → Uninstall. It removes the microphone, your settings and the app. If you already deleted the app, run this in Terminal:<br><br><code id="uninstall-cmd">bash &lt;(curl -fsSL https://januszpxyz.github.io/scramdio-updates/uninstall.sh)</code></p></details>
       <details><summary>What do I need?</summary>
-        <p>A Mac with macOS 14 Sonoma or later, Apple silicon or Intel.</p></details>
+        <p>A Mac with macOS 14 Sonoma or later, Apple silicon or Intel. The natural voice needs macOS 15 Sequoia or later on Apple silicon, and a one-time 337 MB download from inside the app. Other Macs use Efficient, which disguises your voice with classic signal processing.</p></details>
     </div>
   </section>
 </main>
