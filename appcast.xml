@@ -3,6 +3,27 @@
     <channel>
         <title>Scramdio</title>
         <item>
+            <title>1.1.1</title>
+            <pubDate>Wed, 16 Dec 2026 12:59:39 +0100</pubDate>
+            <sparkle:version>5</sparkle:version>
+            <sparkle:shortVersionString>1.1.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>Scramdio 1.1.1</h2>
+<ul>
+<li><b>Fixed: voice setup crashed the app</b> when you pressed Start Reading. Match voices to you works again.</li>
+<li><b>No more clicks</b> when disguise starts or stops: the voice now fades in and out.</li>
+<li><b>Smoother under load.</b> The natural voice gets real-time priority, and in the rare case it runs late (for example while recording video), the gap is smoothed instead of clicking.</li>
+<li><b>Microphone tips in Settings.</b> A headset microphone sounds best. AirPods and other Bluetooth headsets switch to call mode when Scramdio starts, which briefly interrupts other audio and video, so start Scramdio before recording a video.</li>
+</ul>
+]]></description>
+            <enclosure url="https://januszpxyz.github.io/scramdio-updates/Scramdio-1.1.1.zip" length="4774831" type="application/octet-stream" sparkle:edSignature="mgSzoQtos1SSdeCoAACG3MYuLztHAhqJLcqXoudRS1A5Kv4PA2z0V3wJheHaN6hUUkvGSj+xn2P4EFj332sSAg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://januszpxyz.github.io/scramdio-updates/Scramdio5-4.delta" sparkle:deltaFrom="4" length="296138" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="979056" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="eNAHN6z4blSDbpjowVGQyk4jFEW9T4K1oHDAPV2mkkUSyD51A8UElXxSVId60uQXK3g2bpwMAGAlK2RupR43Ag=="/>
+                <enclosure url="https://januszpxyz.github.io/scramdio-updates/Scramdio5-2.delta" sparkle:deltaFrom="2" length="2709806" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="979056" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="os/62Q84XBS+P/FEmuOJ0n+XNK4betTmDP4V0BUbhtHCLa0OjfdHnLOQMnDW6Mfj8CPhZc4o/tV61NxcD1iXCQ=="/>
+                <enclosure url="https://januszpxyz.github.io/scramdio-updates/Scramdio5-1.delta" sparkle:deltaFrom="1" length="2709186" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="979056" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="76guunJrcw/KezrV9hceNkBoxSXPYPIXYEQgsf7NDXDJOiE15IPUyJcmuYYradlPwgv03gCzsihECAIh1ZAIBg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.1.0</title>
             <pubDate>Sun, 13 Dec 2026 18:29:25 +0100</pubDate>
             <sparkle:version>4</sparkle:version>
