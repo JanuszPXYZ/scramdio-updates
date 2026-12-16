@@ -263,6 +263,8 @@
         <p>Once, to install the Scramdio Microphone into macOS. Sound pauses in all apps for a few seconds while it installs, so don’t do it during a call.</p></details>
       <details><summary>How do I uninstall it?</summary>
         <p>In Scramdio, open Settings → About Scramdio → Uninstall. It removes the microphone, your settings and the app. If you already deleted the app, run this in Terminal:<br><br><code id="uninstall-cmd">bash &lt;(curl -fsSL https://januszpxyz.github.io/scramdio-updates/uninstall.sh)</code></p></details>
+      <details><summary>Why does Activity Monitor show two Scramdio processes?</summary>
+        <p>The second one is Scramdio’s crash guard. If Scramdio ever crashed during a call, the Scramdio Microphone would go silent, so a tiny copy of the app waits in the background and restarts it if that happens (at most three times in two minutes). It doesn’t use the microphone, the network or any of your data: it only waits for the app to exit. To see which is which, run <code>ps -ax | grep Scramdio</code> in Terminal: the crash guard is the one started with <code>--watchdog</code>. To stop both, choose Quit Scramdio in the app (⌘Q). If you Force Quit the app instead, the crash guard brings it back, so Force Quit the crash guard first.</p></details>
       <details><summary>What do I need?</summary>
         <p>A Mac with macOS 14 Sonoma or later, Apple silicon or Intel. The natural voice needs macOS 15 Sequoia or later on Apple silicon, and a one-time 337 MB download from inside the app. Other Macs use Efficient, which disguises your voice with classic signal processing.</p></details>
     </div>
