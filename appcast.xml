@@ -3,6 +3,28 @@
     <channel>
         <title>Scramdio</title>
         <item>
+            <title>1.1.3</title>
+            <pubDate>Thu, 17 Dec 2026 12:06:03 +0100</pubDate>
+            <sparkle:version>8</sparkle:version>
+            <sparkle:shortVersionString>1.1.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>Scramdio 1.1.3</h2>
+<ul>
+<li><b>Fixed: the natural voice could stop after about 10 minutes of a call.</b> A memory leak made it slower and slower until it crashed. Long calls now run smoothly for an hour and more.</li>
+<li><b>Fixed: small skips and silences every few minutes</b> when your microphone and the Scramdio Microphone run on slightly different clocks (for example with AirPods). Scramdio now keeps them in step.</li>
+<li><b>Send Feedback</b> in Settings &gt; About opens an email with your version and setup filled in. You can edit everything before sending.</li>
+</ul>
+]]></description>
+            <enclosure url="https://januszpxyz.github.io/scramdio-updates/Scramdio-1.1.3.zip" length="4804019" type="application/octet-stream" sparkle:edSignature="OmN/UnY5SvFdwctFivSfu5ITOlafDbS3+O47lLkbppwNjHrfqxfcg9Eu2wu4sCQtsqsr8A/aNPwt+2iLYaWTCg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://januszpxyz.github.io/scramdio-updates/Scramdio8-7.delta" sparkle:deltaFrom="7" length="307650" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="979056" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="tMCOIcJNQcpLL764mHe2WSliyPaLbBOvjaAJwMsPxkPf7VcG54F/MpB68FDCBRqa6JvuYoKwfHSF3SLkTTCJCw=="/>
+                <enclosure url="https://januszpxyz.github.io/scramdio-updates/Scramdio8-5.delta" sparkle:deltaFrom="5" length="332458" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="979056" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="WRRm4tDyupcX2KZICVATmIc3g1O6SwQpTFZdOdDb0/JqCa5Sf9dA0M/W2lnRSuXPNb0QNX/hWuctK2JDiRewCg=="/>
+                <enclosure url="https://januszpxyz.github.io/scramdio-updates/Scramdio8-4.delta" sparkle:deltaFrom="4" length="377778" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="979056" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="1v6fYa5+cwy8boLJfOiUfhByBAKzbH8pTAAdmq3dbNHWC7fPOfntjwlSSYZZCNlHSUOZ2kXNKGU1HZkNGwDhAQ=="/>
+                <enclosure url="https://januszpxyz.github.io/scramdio-updates/Scramdio8-2.delta" sparkle:deltaFrom="2" length="2738586" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="979056" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="LX9si/eg+utbS5f54fcFgefyuNEwg4yftMItsya9xjnF7XfFGUDCo0WajMSJ5+jk4Ks1x7MbsaI0ZZgiTeX7Bw=="/>
+                <enclosure url="https://januszpxyz.github.io/scramdio-updates/Scramdio8-1.delta" sparkle:deltaFrom="1" length="2737102" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="979056" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="feNrfDWfeqIci5YGsno2gGt22Tdalx9UlyfLo2SmhepNeCogb7+a2KjDzxyUhouh7JXq7z4BCVY+RnGRL5r/AA=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.1.2</title>
             <pubDate>Wed, 16 Dec 2026 22:45:12 +0100</pubDate>
             <sparkle:version>7</sparkle:version>
@@ -42,27 +64,6 @@
                 <enclosure url="https://januszpxyz.github.io/scramdio-updates/Scramdio5-4.delta" sparkle:deltaFrom="4" length="296138" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="979056" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="eNAHN6z4blSDbpjowVGQyk4jFEW9T4K1oHDAPV2mkkUSyD51A8UElXxSVId60uQXK3g2bpwMAGAlK2RupR43Ag=="/>
                 <enclosure url="https://januszpxyz.github.io/scramdio-updates/Scramdio5-2.delta" sparkle:deltaFrom="2" length="2709806" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="979056" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="os/62Q84XBS+P/FEmuOJ0n+XNK4betTmDP4V0BUbhtHCLa0OjfdHnLOQMnDW6Mfj8CPhZc4o/tV61NxcD1iXCQ=="/>
                 <enclosure url="https://januszpxyz.github.io/scramdio-updates/Scramdio5-1.delta" sparkle:deltaFrom="1" length="2709186" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="979056" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="76guunJrcw/KezrV9hceNkBoxSXPYPIXYEQgsf7NDXDJOiE15IPUyJcmuYYradlPwgv03gCzsihECAIh1ZAIBg=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>1.1.0</title>
-            <pubDate>Sun, 13 Dec 2026 18:29:25 +0100</pubDate>
-            <sparkle:version>4</sparkle:version>
-            <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>Scramdio 1.1: a natural voice</h2>
-<ul>
-<li><b>Natural voice.</b> A neural voice model on your Mac turns your voice into a different, real-sounding person as you speak, with about a tenth of a second of delay. It needs macOS 15 on Apple silicon and a one-time 337 MB download: open the Voice page or Settings and choose Download.</li>
-<li><b>Voices matched to you.</b> Read a short text once, and Scramdio keeps the voices that hide you and sound smooth on your voice. The recording stays in memory and is deleted when your voices are chosen.</li>
-<li><b>Voice gallery.</b> Named voices with short descriptions; listen to each before you pick it. Saved voices remember theirs.</li>
-<li><b>Recording apps keep their sample rate.</b> Scramdio no longer changes the Scramdio Microphone's rate while an app is recording from it.</li>
-</ul>
-<p>Some people stay recognisable to speaker-recognition software in any voice. Voice setup tells you honestly if you're one of them.</p>
-]]></description>
-            <enclosure url="https://januszpxyz.github.io/scramdio-updates/Scramdio-1.1.0.zip" length="4757149" type="application/octet-stream" sparkle:edSignature="yyeV2Rx14r/lRD3HWyI3TLY4tu5/U5c0NPc+riOQsE43vK1f6zRYcr7WPzwJLu8HCcpBz8YzkC1HEkAI4DiBAg=="/>
-            <sparkle:deltas>
-                <enclosure url="https://januszpxyz.github.io/scramdio-updates/Scramdio4-2.delta" sparkle:deltaFrom="2" length="2688762" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="979056" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ZbquWva9wITSOaLozG4EyRwjghW3igxQ5Hg1NDbkFvaFF6e2ouAOv5NCwwvgYa1SYAzKDOKYzFq9nUx8N+5dAg=="/>
-                <enclosure url="https://januszpxyz.github.io/scramdio-updates/Scramdio4-1.delta" sparkle:deltaFrom="1" length="2689178" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="979056" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="5AIBLIfdBvHV7f0WG3kbwr16Zzme4j3NryP5BCHnJMoVChOtdoSG88IR00zcVbkHNbo1N2otihAn+UMuemXkDw=="/>
             </sparkle:deltas>
         </item>
     </channel>
